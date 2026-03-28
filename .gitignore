@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.local
+*.exe
+server
+backend/calorie.db
+.DS_Store
